@@ -11,7 +11,7 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png" width="100%">
 
-<h3 align="center">✨ About Me</h3>
+<h3 align="center"> About Me</h3>
 <table>
 <tr>
 <td width="60%" valign="top">
@@ -60,18 +60,9 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png" width="100%">
 
-<h3 align="center">🧭 Contribution Compass</h3>
 
-<div align="center">
 
-<!-- auto-refreshed every 6h by .github/workflows/compass.yml -->
-<img src="https://raw.githubusercontent.com/loveyadav1015/loveyadav1015/main/assets/compass.svg" width="65%"/>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png" width="100%">
-
-<h3 align="center">🧠 KnowHow</h3>
+<h3 align="center"> KnowHow</h3>
 
 <p align="center"><b>Tools</b></p>
 <p align="center">
@@ -98,7 +89,7 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png" width="100%">
 
-<h3 align="center">🌐 Contact</h3>
+<h3 align="center"> Contact</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/love-yadav-b13b46380/"><img src="https://img.shields.io/badge/LINKEDIN-00FF9C?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
