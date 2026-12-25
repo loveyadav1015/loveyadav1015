@@ -23,29 +23,29 @@
 
   <!-- axes -->
   <line x1="250" y1="200" x2="250" y2="170" stroke="url(#glow)" stroke-width="2.5" filter="url(#softGlow)"/>
-  <line x1="250" y1="200" x2="250" y2="261.4112506383726" stroke="url(#glow)" stroke-width="2.5" filter="url(#softGlow)"/>
-  <line x1="250" y1="200" x2="106.98082758516881" y2="200" stroke="url(#glow)" stroke-width="2.5" filter="url(#softGlow)"/>
-  <line x1="250" y1="200" x2="305.298221281347" y2="200" stroke="url(#glow)" stroke-width="2.5" filter="url(#softGlow)"/>
+  <line x1="250" y1="200" x2="250" y2="261.7448390550312" stroke="url(#glow)" stroke-width="2.5" filter="url(#softGlow)"/>
+  <line x1="250" y1="200" x2="107.17588126665558" y2="200" stroke="url(#glow)" stroke-width="2.5" filter="url(#softGlow)"/>
+  <line x1="250" y1="200" x2="305.74846452537247" y2="200" stroke="url(#glow)" stroke-width="2.5" filter="url(#softGlow)"/>
 
   <!-- endpoint nodes -->
   <circle cx="250" cy="170" r="5" fill="#FF6F91" filter="url(#softGlow)"/>
-  <circle cx="250" cy="261.4112506383726" r="5" fill="#FF6F91" filter="url(#softGlow)"/>
-  <circle cx="106.98082758516881" cy="200" r="5" fill="#FF6F91" filter="url(#softGlow)"/>
-  <circle cx="305.298221281347" cy="200" r="5" fill="#FF6F91" filter="url(#softGlow)"/>
+  <circle cx="250" cy="261.7448390550312" r="5" fill="#FF6F91" filter="url(#softGlow)"/>
+  <circle cx="107.17588126665558" cy="200" r="5" fill="#FF6F91" filter="url(#softGlow)"/>
+  <circle cx="305.74846452537247" cy="200" r="5" fill="#FF6F91" filter="url(#softGlow)"/>
   <circle cx="250" cy="200" r="7" fill="#845EC2" filter="url(#softGlow)"/>
 
   <!-- labels -->
   <text x="250" y="140" text-anchor="middle" fill="#FFD6E8" font-size="14" font-weight="700">0%</text>
   <text x="250" y="158" text-anchor="middle" fill="#c9c3e0" font-size="12">Code Review</text>
 
-  <text x="250" y="287.4112506383726" text-anchor="middle" fill="#FFD6E8" font-size="14" font-weight="700">6.9%</text>
-  <text x="250" y="305.4112506383726" text-anchor="middle" fill="#c9c3e0" font-size="12">Pull Requests</text>
+  <text x="250" y="287.7448390550312" text-anchor="middle" fill="#FFD6E8" font-size="14" font-weight="700">7.0%</text>
+  <text x="250" y="305.7448390550312" text-anchor="middle" fill="#c9c3e0" font-size="12">Pull Requests</text>
 
-  <text x="51.98082758516881" y="194" text-anchor="middle" fill="#FFD6E8" font-size="14" font-weight="700">88.7%</text>
-  <text x="51.98082758516881" y="212" text-anchor="middle" fill="#c9c3e0" font-size="12">Commits</text>
+  <text x="52.17588126665558" y="194" text-anchor="middle" fill="#FFD6E8" font-size="14" font-weight="700">88.4%</text>
+  <text x="52.17588126665558" y="212" text-anchor="middle" fill="#c9c3e0" font-size="12">Commits</text>
 
-  <text x="360.298221281347" y="194" text-anchor="middle" fill="#FFD6E8" font-size="14" font-weight="700">4.4%</text>
-  <text x="360.298221281347" y="212" text-anchor="middle" fill="#c9c3e0" font-size="12">Issues</text>
+  <text x="360.74846452537247" y="194" text-anchor="middle" fill="#FFD6E8" font-size="14" font-weight="700">4.6%</text>
+  <text x="360.74846452537247" y="212" text-anchor="middle" fill="#c9c3e0" font-size="12">Issues</text>
 
   <text x="250" y="380" text-anchor="middle" fill="#5f5a78" font-size="10">updated 2026-12-25 · last 365 days</text>
 </svg>
